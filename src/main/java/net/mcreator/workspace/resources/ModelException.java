@@ -21,6 +21,7 @@ package net.mcreator.workspace.resources;
 
 public class ModelException extends Exception {
 
+	// Constructor to create exception with a custom message
 	public ModelException(String message) {
 		super(message);
 	}
