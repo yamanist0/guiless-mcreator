@@ -49,6 +49,7 @@ public class BlocklyTemplateIO {
 		Element start_block = BlocklyBlockUtil.getStartBlock(doc, blocklyEditorType.startBlockName());
 
 		// if there is no start block, we return empty string
+		System.out.println("Start block: " + start_block);
 		if (start_block == null)
 			throw new ParseException("Could not find start block!", -1);
 
